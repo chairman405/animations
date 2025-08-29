@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bringing Web Pages to Life</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <h1>🎬 CSS + JavaScript Interactive Experience</h1>
+
+  <!-- 🎨✨ Part 1: CSS Animations -->
+  <section>
+    <h2>Part 1: CSS3 Transitions & Animations</h2>
+    <button class="animated-btn">Hover Me 🎨</button>
+
+    <div class="box fade-box">I fade in & out</div>
+    <div class="box slide-box">I slide left/right</div>
+  </section>
+
+  <!-- 📚✨ Part 2: JavaScript Functions -->
+  <section>
+    <h2>Part 2: JavaScript Functions (Scope & Reuse)</h2>
+    <button onclick="showSquare(4)">Calculate 4²</button>
+    <p id="squareResult"></p>
+  </section>
+
+  <!-- 🎨🎬 Part 3: Combining CSS & JS -->
+  <section>
+    <h2>Part 3: JS + CSS Animations</h2>
+    <button id="animateBtn">Animate the Box 🎬</button>
+    <div id="animateBox" class="animate-box">✨</div>
+
+    <button id="modalBtn">Open Modal</button>
+    <div id="modal" class="modal">
+      <div class="modal-content">
+        <p>This modal slides & fades! 🎉</p>
+        <button id="closeModal">Close</button>
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
